@@ -9,3 +9,7 @@ The font is used in three sizes, and all of them are expressed in relation to th
 * width of the screen divided by 80 for the text at the bottom of the screen.
 
 The colour of the text, expressed in its red, green and blue components on a scale from 0 to 255 is 250, 50, 170 (a shade of violet).
+
+***
+
+Go back to [Home page](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki)
