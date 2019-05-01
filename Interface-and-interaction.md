@@ -1,0 +1,16 @@
+## Interface
+The interface is comprised of the info screen and a writing at the bottom of the screen that reminds the user how to bring up the info screen.
+
+The info screen is comprised of:
+* Name of the program
+* Central zone with different pieces of information about how to interact with the program, surrounded by rectangles. The perimeter of the rectangles changes colour dynamically in the same way the lines do.
+* Two symmetrical screenshots of an earlier version of the program behind the information.
+
+See the Assets page for more detail about font and colours.
+
+## Interaction
+The program is currently made to be used with Wacom pen graphics tablet, since it uses the Tablet Processing library.
+The users can draw the landscape moving the pen across the tablet, generate a new set of lines tapping the tablet with the pen, and push different buttons on the top side of the tablet to perform other operations.
+The buttons have been labelled with coloured stickers to distinguish them, the users can:
+* Push the white labelled button to show and hide controls
+* Push the red and yellow labelled buttons to switch between programs with different number of lines.
