@@ -4,6 +4,8 @@ The visuals do not necessarily have a strict meaning being conveyed, but rely on
 
 The intention is to make the user get lost in the visuals that they are drawing and in the act of drawing them. The experience that is being sought after is the kind of wandering reflection in which we sometimes find ourselves while looking at a fire or ocean waves.
 
+![Example](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/Doctumentation%20Images/Example.jpg)
+
 
 ***
 
