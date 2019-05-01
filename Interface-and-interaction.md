@@ -17,9 +17,14 @@ See the [Media assets](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini-
 ## Interaction
 The program is currently made to be used with Wacom pen graphics tablet, since it uses the Tablet Processing library.
 The users can draw the landscape moving the pen across the tablet, generate a new set of lines tapping the tablet with the pen (there is a bug with the tapping interaction, see the [Bugs](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Bugs) page), and push different buttons on the top side of the tablet to perform other operations.
+
+
 The buttons have been labelled with coloured stickers to distinguish them, the users can:
-* Push the white labelled button to show and hide controls
-* Push the red and yellow labelled buttons to switch between programs with different number of lines.
+* Push the white labelled button (corresponding to the Ctrl button on both Mac and Windows keyboards) to show and hide controls
+* Push the red and yellow labelled buttons (corresponding respectively to the Shift and Alt buttons) to switch between programs with different number of lines.
+
+This is where i placed the labels on the Tablet:
+![Tablet with Labels](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/Doctumentation%20Images/Tablet%20with%20Lables.jpg)
 
 ***
 
