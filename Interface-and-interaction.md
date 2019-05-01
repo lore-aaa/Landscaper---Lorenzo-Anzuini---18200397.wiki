@@ -1,6 +1,12 @@
 ## Interface
 The interface is comprised of the info screen and a writing at the bottom of the screen that reminds the user how to bring up the info screen.
 
+This is the info screen
+![Info Screen](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/Doctumentation%20Images/Info%20screen.png)
+
+And this is the writing that shows how to access it (visible in context in the screenshots [here](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Basic-elements#moving-lines))
+![Bottom Writing](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/Doctumentation%20Images/Bottom%20Writing.jpg)
+
 The info screen is comprised of:
 * Name of the program
 * Central zone with different pieces of information about how to interact with the program, surrounded by rectangles. The perimeter of the rectangles changes colour dynamically in the same way the lines do.
