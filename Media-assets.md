@@ -1,6 +1,14 @@
 The media assets included in the program (aside from the code itself) are:
 * The Tablet library, downloadable [here](https://github.com/codeanticode/tablet) or from the "Add Library…" tool in the processing IDE
 * The two screenshots used in the background of the info screen
+
+
+![Background Image 1](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/data/screen.jpg)
+
+
+![Background Image 2](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/data/screen2.jpg)
+
+
 * The Muli-Regular font.
 
 The font is used in three sizes, and all of them are expressed in relation to the dimension of the screen (instead of being expressed in terms of absolute pixels, which would create problems with screens of different sizes):
