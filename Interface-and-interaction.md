@@ -17,7 +17,7 @@ This is the writing that shows how to access the info screen (visible in context
 
 
 
-See the [Media assets](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Media-assets) page for more detail about font, colours and files.
+See the [Media assets](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Media-assets) page for more detail about font, colours and files, and the [Technical documentation](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Technical-documentation) page and the code itself for details on the functioning of the program.
 
 ## Interaction
 The program is currently made to be used with Wacom pen graphics tablet, since it uses the [Tablet](https://github.com/codeanticode/tablet) Processing library.
