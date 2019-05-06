@@ -6,6 +6,8 @@ The two elements are:
 
 Both of these elements are handled by the [Landscape.pde](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/LANDSCAPER_Lorenzo_Anzuini_18200397/Landscape.pde) file, that, having the role of an object factory, creates their arrangement, generates and passes on the correct data when needed.
 
+See the [Technical documentation](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Technical-documentation) page and the code itself for details.
+
 ## Moving lines
 
 ![Moving Lines](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/Doctumentation%20Images/LiveLines.jpg)
