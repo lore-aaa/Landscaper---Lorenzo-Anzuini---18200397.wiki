@@ -27,9 +27,9 @@ User testing will give important insight in what needs to be done to perfect it.
 
 ## Mid term
 ### Implement undo function
-This change has been prepared with the implementation of the TailLine object (so that the program knows about everything that is being drawn on the screen, and can act upon it, instead of just drawing on the background) and of the ring buffers (for details see the [Basic elements - Tail lines](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Basic-elements#tail-lines) page and the update() function in the [Landscaper.pde](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/Landscape.pde) sketch which is extensively commented). To allow users so undo and redo, the program should be able to store and visualize upon request old stares of the lines.
+This change has been prepared with the implementation of the TailLine object (so that the program knows about everything that is being drawn on the screen, and can act upon it, instead of just drawing on the background) and of the ring buffers (for details see the [Basic elements - Tail lines](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Basic-elements#tail-lines) page and the update() function in the [Landscaper.pde](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/LANDSCAPER_Lorenzo_Anzuini_18200397/Landscape.pde) sketch which is extensively commented). To allow users so undo and redo, the program should be able to store and visualize upon request old stares of the lines.
 
-Currently the program displays all the states that it stores (see show() fuunction in [Landscaper.pde](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/Landscape.pde) sketch), instead it should store more states that are being displayed, so that the user can scroll through past ones.
+Currently the program displays all the states that it stores (see show() function in [Landscaper.pde](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/LANDSCAPER_Lorenzo_Anzuini_18200397/Landscape.pde) sketch), instead it should store more states that are being displayed, so that the user can scroll through past ones.
 
 The keys used to undo and redo could be respectively "z" and "y".
 
