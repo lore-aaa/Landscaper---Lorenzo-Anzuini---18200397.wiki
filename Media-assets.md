@@ -2,7 +2,7 @@
 
 The media assets included in the program (aside from the code itself) are:
 * The Tablet library, downloadable [here](https://github.com/codeanticode/tablet) or from the "Add Library…" tool in the processing IDE
-* The two screenshots used in the background of the info screen
+* The two screenshots used in the background of the info screen (available in the [data](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/tree/master/data) folder as "screen.jpg" and "screen2.jpg"
 
 
 ![Background Image 1](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/data/screen.jpg)
