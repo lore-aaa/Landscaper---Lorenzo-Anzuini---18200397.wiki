@@ -2,16 +2,16 @@
 
 The media assets included in the program (aside from the code itself) are:
 * The Tablet library, downloadable [here](https://github.com/codeanticode/tablet) or from the "Add Library…" tool in the processing IDE
-* The two screenshots used in the background of the info screen (available in the [data](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/tree/master/data) folder as "screen.jpg" and "screen2.jpg"
+* The two screenshots used in the background of the info screen (available in the [data](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/tree/master/LANDSCAPER_Lorenzo_Anzuini_18200397/data) folder as "screen.jpg" and "screen2.jpg"
 
 
-![Background Image 1](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/data/screen.jpg)
+![Background Image 1](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/LANDSCAPER_Lorenzo_Anzuini_18200397/data/screen.jpg)
 
 
-![Background Image 2](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/data/screen2.jpg)
+![Background Image 2](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/blob/master/LANDSCAPER_Lorenzo_Anzuini_18200397/data/screen2.jpg)
 
 
-* The Muli-Regular font, available [here](https://fonts.google.com/specimen/Muli) or in the [data](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/tree/master/data) folder of the program
+* The Muli-Regular font, available [here](https://fonts.google.com/specimen/Muli) or in the [data](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/tree/master/LANDSCAPER_Lorenzo_Anzuini_18200397/data) folder of the program
 
 
 The font is used in three sizes, and all of them are expressed in relation to the dimension of the screen (instead of being expressed in terms of absolute pixels, which would create problems with screens of different sizes):
