@@ -1,4 +1,4 @@
-The code is extensively commented, and it works as its own documentation. The way in which the different .pde files work is intertwined, and the code makes sense as a whole. Here are some suggestions on how to go about understanding the code
+The code is extensively commented, and it works as its own documentation. The way in which the different .pde files work is intertwined, and the code makes sense as a whole. Here are some suggestions on how to go about understanding the code.
 
 ### General Remarks
 
