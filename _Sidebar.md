@@ -3,6 +3,6 @@
 * [Interface and interaction](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Interface-and-interaction)
 * [Design values](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Design-values)
 * [Media assets ](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Media-assets)
-* [Tracking spreadsheets](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Tracking-spreadsheets)
+* [Next steps for development](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Next-steps-for-development)
 * [Bugs ](https://github.com/lore-aaa/Landscaper---Lorenzo-Anzuini---18200397/wiki/Bugs)
 
